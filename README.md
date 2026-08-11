@@ -1,8 +1,8 @@
-# Ağ Envanteri — 4B Plaza Enterprise
+# Ağ Envanteri Scanner
 
 **Kurumsal ağınızda bağlı olan tüm cihazları anlık olarak listeler.**
 
-⚠️ **UYARI:** Bu tool yalnızca **kendi kurumsal ağınızda** kullanılmalıdır. Başkasının ağını izinsiz taramak yasal sorun doğurabilir.
+🔒 **UYARI:** Bu tool yalnızca **kendi kurumsal ağınızda** veya **iznin olduğu ağlarda** kullanılmalıdır. Başkasının ağını izinsiz taramak **yasal sorun** doğurabilir.
 
 ---
 
@@ -10,7 +10,7 @@
 
 ✅ Tüm bağlı cihazları (IP, MAC, üretici bilgisi) gösterir  
 ✅ Her çalıştırıldığında anlık rapor üretir  
-✅ 7 ayrı ağı (yemekhane, cafe, depo, vb.) tarayabilir  
+✅ Birden fazla ağ / subnet tarayabilir  
 ✅ Zaman damgalı raporlar kaydeder (`ag_raporlari/` klasörü)  
 
 ---
@@ -36,14 +36,14 @@ cd ag-tarama
 sudo python3 ag_tarama.py
 ```
 
-### **Seçenek 2: Belirli ağları tara (7 ağınız için)**
+### **Seçenek 2: Belirli ağları tara**
 
 ```bash
 # Tek ağ
 sudo python3 ag_tarama.py 192.168.10.0/24
 
 # Birden fazla ağ (Router arası geçiş varsa)
-sudo python3 ag_tarama.py 192.168.10.0/24 192.168.20.0/24 192.168.30.0/24
+sudo python3 ag_tarama.py 192.168.100.0/24 192.168.200.0/24
 ```
 
 ---

@@ -14,16 +14,16 @@ KULLANIM:
     # 1) Şu an bağlı olduğunuz ağı otomatik bul ve tara:
     sudo python3 ag_tarama.py
 
-    # 2) Belirli ağ(lar)ı tara (7 ayrı ağınız için):
-    sudo python3 ag_tarama.py 192.168.10.0/24 192.168.20.0/24
+    # 2) Belirli ağ(lar)ı tara (birden fazla ağınız varsa):
+    sudo python3 ag_tarama.py 192.168.100.0/24 192.168.200.0/24
 
 sudo neden gerekli: MAC adresi ve üretici bilgisi ancak yönetici
 haklarıyla (ARP) doğru okunur. sudo'suz da çalışır ama MAC eksik olur.
 ────────────────────────────────────────────────────────────────────
 
-ÖNEMLİ — 7 AYRI AĞINIZ İÇİN:
-Bu Mac yalnızca ERİŞEBİLDİĞİ ağları tarayabilir. Ağlarınız (yemekhane,
-cafe, depo...) birbirinden yalıtılmış VLAN'larsa iki yol var:
+ÖNEMLİ — BİRDEN FAZLA AĞINIZ VARSA:
+Bu Mac yalnızca ERİŞEBİLDİĞİ ağları tarayabilir. Ağlarınız birbirinden
+yalıtılmış VLAN'larsa iki yol var:
   A) Mac'i sırayla her ağa bağlayıp scripti çalıştırın, VEYA
   B) Router/firewall bu ağlar arası yönlendirmeye izin veriyorsa,
      tüm subnet'leri argüman olarak verip tek seferde tarayın.
